@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时生成的学习数据（成绩、错题）
+data/progress/
+
+# IDE / 编辑器
+.DS_Store
+.idea/
+.vscode/
+
+# CodeBuddy 工作数据
+.codebuddy/
+
+# Streamlit
+.streamlit/secrets.toml
