@@ -86,12 +86,12 @@ def _render_records() -> None:
 def render() -> None:
     st.title("📐 几何 · 等高模型")
     tab1, tab2, tab3, tab4 = st.tabs(
-        ["📖 知识讲解", "🖱️ 动态图形实验室", "✏️ 课后练习", "📊 学习记录"]
+        ["🖱️ 动态图形实验室", "📖 知识讲解", "✏️ 课后练习", "📊 学习记录"]
     )
     with tab1:
-        _render_knowledge()
-    with tab2:
         _render_lab()
+    with tab2:
+        _render_knowledge()
     with tab3:
         _render_practice()
     with tab4:
